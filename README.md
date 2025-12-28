@@ -1,0 +1,2 @@
+# deepseek-ocr
+DeepSeek OCR
